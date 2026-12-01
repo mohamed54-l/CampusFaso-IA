@@ -1,0 +1,6 @@
+{
+  "name": "CampusFaso AI",
+  "description": "Assistant intelligent d'information, d'orientation universitaire et de vie estudiantine au Burkina Faso autour de la plateforme CampusFaso.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
